@@ -20,5 +20,18 @@
 |[HU-012](https://github.com/migueltovarb/ISWDISENO202502-2fernandorosero91/issues/12)|Actualizar estados de tareas|
 |[HU-013](https://github.com/migueltovarb/ISWDISENO202502-2fernandorosero91/issues/13)|Eliminar tarea|
 
+## Módulo 3: NOTIFICACIONES Y ALERTAS
+|Código|Historia de Usuario|
+|------|------|
+|[HU-014](https://github.com/migueltovarb/ISWDISENO202502-2fernandorosero91/issues/14)|Notificaciones de nuevas tareas|
+|[HU-015](https://github.com/migueltovarb/ISWDISENO202502-2fernandorosero91/issues/15)|Alertas de vencimiento o retraso|
+
+## Módulo 4: REPORTES Y ANALISIS
+|Código|Historia de Usuario|
+|------|------|
+|[HU-016](https://github.com/migueltovarb/ISWDISENO202502-2fernandorosero91/issues/16)|Reportes de productividad por empleado|
+|[HU-017](https://github.com/migueltovarb/ISWDISENO202502-2fernandorosero91/issues/17)|Cerrar Sesión|
+|[HU-018](https://github.com/migueltovarb/ISWDISENO202502-2fernandorosero91/issues/18)|Asignacion de roles|
+
 
 
