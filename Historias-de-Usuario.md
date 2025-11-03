@@ -15,4 +15,10 @@
 |[HU-007](https://github.com/migueltovarb/ISWDISENO202502-2fernandorosero91/issues/7)|Editar Proyecto|
 |[HU-008](https://github.com/migueltovarb/ISWDISENO202502-2fernandorosero91/issues/8)|Eliminar Proyecto|
 |[HU-009](https://github.com/migueltovarb/ISWDISENO202502-2fernandorosero91/issues/9)|Crear Tarea|
-|[HU-010](https://github.com/migueltovarb/ISWDISENO202502-2fernandorosero91/issues/10)|Asignacion tareas a empleados|
+|[HU-010](https://github.com/migueltovarb/ISWDISENO202502-2fernandorosero91/issues/10)|Asignar tareas a empleados|
+|[HU-011](https://github.com/migueltovarb/ISWDISENO202502-2fernandorosero91/issues/11)|Editar tareas|
+|[HU-012](https://github.com/migueltovarb/ISWDISENO202502-2fernandorosero91/issues/12)|Actualizar estados de tareas|
+|[HU-013](https://github.com/migueltovarb/ISWDISENO202502-2fernandorosero91/issues/13)|Eliminar tarea|
+
+
+
