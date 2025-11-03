@@ -12,7 +12,7 @@
 |Código|Historia de Usuario|
 |------|------|
 |[HU-006](https://github.com/migueltovarb/ISWDISENO202502-2fernandorosero91/issues/6)|Crear Proyectos|
-|[HU-002](https://github.com/migueltovarb/ISWDISENO202502-2fernandorosero91/issues/2)|Iniciar Sesión|
-|[HU-003](https://github.com/migueltovarb/ISWDISENO202502-2fernandorosero91/issues/3)|Recuperar Contraseña|
+|[HU-007](https://github.com/migueltovarb/ISWDISENO202502-2fernandorosero91/issues/7)|Editar Proyecto|
+|[HU-008](https://github.com/migueltovarb/ISWDISENO202502-2fernandorosero91/issues/8)|Eliminar Proyecto|
 |[HU-004](https://github.com/migueltovarb/ISWDISENO202502-2fernandorosero91/issues/4)|Cerrar Sesión|
 |[HU-004](https://github.com/migueltovarb/ISWDISENO202502-2fernandorosero91/issues/5)|Asignacion de roles|
