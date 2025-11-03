@@ -29,8 +29,8 @@
 ## Módulo 4: REPORTES Y ANALISIS
 |Código|Historia de Usuario|
 |------|------|
-|[HU-016](https://github.com/migueltovarb/ISWDISENO202502-2fernandorosero91/issues/16)|Listado de proyectos|
-|[HU-017](https://github.com/migueltovarb/ISWDISENO202502-2fernandorosero91/issues/17)|Listado de tareas|
+|[HU-016](https://github.com/migueltovarb/ISWDISENO202502-2fernandorosero91/issues/16)|Listar proyectos|
+|[HU-017](https://github.com/migueltovarb/ISWDISENO202502-2fernandorosero91/issues/17)|Litar tareas|
 |[HU-018](https://github.com/migueltovarb/ISWDISENO202502-2fernandorosero91/issues/18)|Reportes de productividad por empleado|
 
 
